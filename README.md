@@ -17,4 +17,4 @@
 - IDE：VSCode + CMake Tools + Cortex-Debug
 - 调试：J-Link / ST-Link
 - 版本管理：Git + GitHub
-
+## 详细见装甲车方案文档.pdf
