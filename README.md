@@ -15,6 +15,6 @@
 - 工具链：ARM GNU Toolchain（arm-none-eabi）
 - 构建：CMake + Ninja
 - IDE：VSCode + CMake Tools + Cortex-Debug
-- 调试：J-Link / ST-Link
+- 调试：ST-Link
 - 版本管理：Git + GitHub
 ## 详细见装甲车方案文档.pdf
